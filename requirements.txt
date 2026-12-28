@@ -385,9 +385,7 @@ bracex==3.0.1 \
     --hash=sha256:4e38e32392e4a4780fe15d644bfc7c8514057cfc3861e060b11814ce829c25e4 \
     --hash=sha256:6523ad83aeb5098a4ee597cff0f964442ff74e460bd3fafaffab6a013ff2288c
     # via wcmatch
-certifi==2026.7.22 \
-    --hash=sha256:62f22742b58a1a33014a2b6b706588a8d7e2a88ae7bd1a6ebe8c992928483775 \
-    --hash=sha256:741e2c3b351ddf169a738da9f2c048608ff7f2c5cc02f1ebc6b118bb090d5d55
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2026.7.22/3e441ad9-1437-413f-825a-4f1ec90a54bc/7311547c-be5f-420f-a6fa-1808bae1b649/certifi-2026.7.22-py3-none-any.whl --hash=sha256:a0aa908409532d405c6f9e1ac9b1f0d9ab901832638991e27d722bfe449e07a0
     # via
     #   -r requirements.in
     #   httpcore
